@@ -1,6 +1,7 @@
 :root {
   --gradient-top: light-dark(rgb(212, 242, 248), #262676);
   --gradient-bottom: light-dark(rgb(71, 182, 207), #0f0f31);
+  --sand-color: light-dark(#f4a460, #967366);
 }
 
 html {
@@ -88,16 +89,12 @@ html {
   box-sizing: border-box;
 }
 
-img {
-  max-width: 100%;
-}
-
 body {
   background-color: var(--background);
   position: relative;
   margin: 0;
   padding: 3.5rem 1rem 2rem; /* Top padding leaves room for the moon icon */
-  background-image: url("../images/Site_background.svg");
+  background-image: url("../images/Site\ background.svg");
   background-position: left;
   background-repeat: repeat;
 }
@@ -134,13 +131,72 @@ h3 {
   font-family: "Unageo", system-ui;
 }
 
-p {
+h4 {
   text-align: center;
   margin: 1rem auto;
   width: 100%;
   max-width: clamp(26em, 26em, 18em);
   line-height: 1.5;
-  font-size: clamp(0.8em, 0.8em, 1.5em);
+  font-size: clamp(1em, 1em, 1.5em);
+  font-family: "Unageo", system-ui;
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    50% 200%,
+    50% 200%
+  ); /* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/basic-shape/polygon */
+}
+
+.grid-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding-top: 5em;
+}
+
+/* https://www.shapedivider.app/ */
+.custom-shape-divider-bottom-1796214595 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 900px; /* height wave + sand block */
+  overflow: hidden;
+  line-height: 0;
+  z-index: -1;
+}
+
+.custom-shape-divider-bottom-1796214595 svg {
+  position: relative;
+  display: block;
+  width: calc(137% + 1.3px);
+  height: 170px; /* golven wave */
+  transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1796214595 .shape-fill {
+  fill: var(--sand-color);
+}
+
+.custom-shape-divider-bottom-1796214595::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 150%;
+  background-color: var(--sand-color);
+  margin-top: -1px;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .custom-shape-divider-bottom-1796214595 svg {
+    width: calc(137% + 1.3px);
+    height: 154px;
+    max-width: 100%;
+  }
+}
+p {
+  width: 100%;
+  max-width: 50em;
   font-family: "Unageo", system-ui;
 }
 
@@ -150,6 +206,83 @@ input[type="radio"] {
   transform: scale(2);
 }
 
+footer nav {
+  display: none;
+}
+
+footer {
+  padding-top: 5em;
+}
+
+form {
+  max-width: 30em;
+  font-family: "Unageo", system-ui;
+}
+
+label {
+  display: grid;
+  gap: 0.5em;
+  margin-block-end: 1em;
+  border-radius: 5px;
+  font-family: "Unageo", system-ui;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  max-width: 30em;
+}
+
+input,
+textarea {
+  font: inherit;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 5lh;
+  padding: 1em;
+  border-radius: 5px;
+}
+
+fieldset {
+  padding: 1em;
+  border: none;
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+button {
+  padding: 5px;
+  border-radius: 5px;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid yellow;
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 3px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 3px solid var(--highlight-valid);
+}
+
+fieldset:valid {
+  background: var(--bg-valid);
+}
 /**************************
 * MARK: Section ...
 **************************/

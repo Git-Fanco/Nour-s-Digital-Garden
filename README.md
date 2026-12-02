@@ -211,3 +211,69 @@ visual hierarchy neem ik voor nu me.
 Ik heb vandaag wat puntjes om de i gezet voordat ik mijn werk van sprint 1 inlever. Als eerste heb ik de light en dark mode-knop vastgezet aan de bovenkant van de site (ervoor volgend de knop je met het scrollen naar beneden) en ik heb mijn introtekst aangepast en in een naar beneden-pijl gemaakt om mijn bezoekers te nudge naar beneden.
 
 ![alt text](<readme-images/Week_2_process (3).png>)
+
+# 27/11/2026
+
+Ik heb aan het begin van de ochtend een zelfevaluatie ingevuld die ik later tijdens het Retrospect-gesperk aan mijn docent gaf voor beoordeling.
+
+![alt text](readme-images/Week_2_zelfevaluatie.jpg)
+
+We hebben een rangshikken gemaakt van de metafoor van vorige studenten, wat schetsen oefeningen en een daltekening over hoe dit sprint ging.
+
+![alt text](readme-images/Week_2_retrospect_rang.jpg)
+![alt text](readme-images/Week_2_retrospect_1.jpg)
+![alt text](readme-images/Week_2_retrospect_2.jpg)
+
+We hebben ook zelf een metafoor moeten maken. ik heb een lang pad met verestelende opstackels gemaakt met een kind aan het begin dat mij moet voorstetten. Het kind is nu wel tevreden met zijn proces, maar er zijn grote uitdagingen die eraan komen.
+
+![alt text](readme-images/Week_2_retrospect_3.jpg)
+
+Ik heb als tip gekregen tijdens het Retrospect-gesperk om clip-path te gebruiken voor mijn introtekst. Ik heb op deze site zelf gekeken hoe het werkt
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/basic-shape/polygon
+
+# 30/11/2026
+
+Vandaag hebben we wat meer uitleg gekregen over de structuur en elementen van HTML. Ook hadden we het over cookies op sites.
+
+Erdem en ik hebben de welingelichte cookie-consentopdracht gedaan, waarbij we de sites van Volkskrant en Paradiso analyseren op uitleg, UX-patterns, business en privacy.
+
+**De checkout vragen voor vandaag:**
+
+_Wat zijn HTML landmark role elements?_
+nav, main, footer
+
+_Wat zijn heading elementen en hoe horen deze 'genest' te worden?_
+Dat zijn de H1, H2 en H3-elementen en je nest ze door met H1 te beginnen als titel en dan door naar H2 voor een kopje en zo ga je verder.
+
+_Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop_
+Ik behandelde cookies als iets dat ik zo snel mogelijk weg wou. maar nu ben ik na de workshop van plan om cookies altijd voortaan uit te zetten.
+
+# 01/12/2026
+
+**Practicum Formulieren**
+Ik heb het practicum gedaan met weinig moeite. na het practicum had ik mijn werk uit codepen naar mijn site geport.
+
+![alt text](<readme-images/Week_3_ Practicum_Formulieren (1).png>)
+![alt text](<readme-images/Week_3_ Practicum_Formulieren (2).png>)
+![alt text](readme-images/Week_3_process.png)
+
+# 02/12/2026
+
+Vandaag hebben we een uitleg gekregen over Wireflows en wat ze handig maken. Als een groepje hebben we een kleine herontwerpopdracht voor een site die wat dark patterns heeft.
+
+Na het wireflow-gedeelte kregen we uitleg hoe een professionele website toegankelijk moet zijn. Ook hebben we een lijst gemaakt van wat mensen als beperkingen kunnen hebben (visueel, auditief, motorisch en cognitief). We hebben ook uitleg gekregen over screen readers, hoe je het gebruikt en een opdracht uitgevoerd ermee. Ik heb ook een spiekbriefje gemaakt voor screen readers.
+
+**De checkout vragen voor vandaag:**
+
+_Wat is een wireflow en wat heb je er aan?_
+Wireflow is een combinatie van een wireframe en flowchart. Een wireflow is handig om te laten zien hoe een pagina eruitziet, ook wat belangrijk is en waar onderdelen gaan staan.
+
+_Wat zijn dark UX patterns? Geef drie voorbeelden..._
+Dark UX-patronen zijn designs die het bedrijf als belangrijk punt ziet dan de gebruiker. voorbeelden: Roach Motel, Hidden Cost, FOMO.
+
+Ik heb ook een wave achtergrond toegevoeg aan mijn site. het was een hoofdpijn om het aan de praat te krijgen maar met hulp van https://www.shapedivider.app heb ik tot nu toe een begin.
+
+![alt text](<readme-images/Week_3_ Wave_process (1).png>)
+![alt text](<readme-images/Week_3_ Wave_process (2).png>)
+![alt text](<readme-images/Week_3_ Wave_process (3).png>)
+![alt text](<readme-images/Week_3_ Wave_process (4).png>)

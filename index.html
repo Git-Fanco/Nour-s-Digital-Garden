@@ -25,7 +25,7 @@
 
     <!-- Voeg jouw eigen domein toe in data-page -->
     <script
-      data-page="https://example.com"
+      data-page="https://nour-s-digital-garden.nl/"
       src="./scripts/main.js"
       defer
     ></script>
@@ -36,35 +36,89 @@
       🌙
     </label>
     <label class="light_dark">
-      <input type="radio" name="theme" value="dark-theme" />
+      <input type="radio" name="theme" value="dark-theme" checked />
       ☀️
     </label>
     <header>
       <h2>Nour's</h2>
       <h1>Digital Oasis</h1>
       <h3>Assalamualaikum warahmatullahi wabarakatuh,</h3>
-      <p>Op deze site wil ik graag niche delen over het land waar</p>
-      <p>mijn ouders van dan komen. Ik ben van plan om een</p>
-      <p>connected site te bouwen waar de kans groot</p>
-      <p>is dat jij toch iets nieuws kan leren</p>
-      <p>over de Marokkaanse cultuur.</p>
+      <h4>
+        Op deze site wil ik graag niche delen over het land waar mijn ouders van
+        dan komen. Ik ben van plan om een connected site te bouwen waar de kans
+        groot is dat jij toch iets nieuws kan leren over de Marokkaanse cultuur.
+      </h4>
     </header>
-    <img class="tagine" src="images/Tagine.png" alt="Tagine" />
-    <img class="sheshia" src="images/Sheshia.png" alt="Sheshia hoed" />
-
-    <nav>
-      <ul>
-        <li><a href="index.html">Link </a></li>
-      </ul>
-    </nav>
     <main>
-      <article>
-        <h3>Alkan</h3>
-      </article>
-
-      <article>
-        <h3>Nog een Alkan</h3>
-      </article>
+      <div class="custom-shape-divider-bottom-1796214595">
+        <svg
+          data-name="Layer 1"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+            class="shape-fill"
+          ></path>
+        </svg>
+      </div>
+      <div class="grid-item">
+        <img src="images/Tagine.png" alt="Tagine pot in het zand" />
+        <p>
+          <!-- A tagine is a conical earthenware pot and the dish prepared in the
+          tagine pot shares the same name as it’s cooking vessel. So tagine is a
+          dish and also a cooking pot. Historically, the nomads in North Africa
+          used the tagine pot as a “portable oven”, allowing them to prepare
+          food at anytime while moving around. The base of the tagine is wide
+          and shallow; its cover has a conical shape and creates a seal on the
+          base. Together, the two pieces make a kind of clay oven that was
+          traditionally placed on an open fire for cooking. While the food is
+          being cooked, steam rises into the cone, condenses and then falls back
+          down into the dish. This cooking method is similar to all the dutch
+          ovens’ method (also known as casserole, french oven and cocotte.), it
+          allows to naturally and continuously baste the dish and to keep the
+          ingredients moist and the meat buttery. The tagines were traditionally
+          made of earthenware and were not glazed. Nowadays, tagines are made of
+          different types of materials, glazed and elegantly decorated. -->
+        </p>
+        <img src="images/Sheshia.png" alt="Sheshia hoed in het zand" />
+        <p>
+          <!--They are the Moroccan reeds hats of the people that inhabit the
+          mountainous regions, known in Moroccan as Jbala. This stems from the
+          Arabic word, Jbel, meaning mountain. So… Jbala means mountain people.
+          The Jbala inhabit the areas around Rif Mountains as you head southward
+          from the Mediterranean, around Tangier, before meeting the Middle
+          Atlas Mountains a bit north of Fez. It is in this region you will see
+          the traditional sheshias coloring the countryside and the local souks,
+          covering the heads of jbeli (mountain men) and jbeliya (mountain
+          women) as they have for centuries.-->
+        </p>
+      </div>
     </main>
   </body>
+  <footer>
+    <label>
+      <input type="checkbox" />
+      Ik ga er mee akkoord dat ik mijn gegevens deel.
+    </label>
+    <form>
+      <fieldset>
+        <legend>Jouw Gegevens</legend>
+        <label>
+          Naam:
+          <input type="text" name="naam" required />
+        </label>
+        <label>
+          Mail:
+          <input type="email" name="mail" required />
+        </label>
+        <label>
+          Bericht:
+          <textarea name="bericht" required></textarea>
+        </label>
+        <button>Versturen</button>
+      </fieldset>
+    </form>
+  </footer>
 </html>
