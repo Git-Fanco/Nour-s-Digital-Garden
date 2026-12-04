@@ -291,3 +291,6 @@ Vandaag heb ik het Practicum Responsive grid + Grid-areas gedaan thuis. ik vond 
 
 Ik heb vandaag de errors van mijn site opgelost met [HTML valideren](https://validator.w3.org/nu/)
 In totaal waren er 4 errors die makkelijk te fixen waren.
+
+Vandaag heb ik ook de sterrenachtergrond achteraan gekregen en het formulier voor nu naar rechts gegooid en een valide kleur toegevoegd.
+![alt text](<readme-images/Week_3_process(2).png>)
