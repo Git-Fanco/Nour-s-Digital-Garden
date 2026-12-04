@@ -286,3 +286,7 @@ Vandaag heb ik het Practicum Responsive grid + Grid-areas gedaan thuis. ik vond 
 ![alt text](<readme-images/Week_3_Practicum Responsive_grid+Grid-areas (1).png>)
 ![alt text](<readme-images/Week_3_Practicum Responsive_grid+Grid-areas (2).png>)
 ![alt text](<readme-images/Week_3_Practicum Responsive_grid+Grid-areas (3).png>)
+
+# 04/12/2026
+
+Ik heb vandaag mijn huidige site verbetered met [HTML valideren](https://validator.w3.org/nu/)
