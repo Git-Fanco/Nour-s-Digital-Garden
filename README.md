@@ -289,4 +289,5 @@ Vandaag heb ik het Practicum Responsive grid + Grid-areas gedaan thuis. ik vond 
 
 # 04/12/2026
 
-Ik heb vandaag mijn huidige site verbetered met [HTML valideren](https://validator.w3.org/nu/)
+Ik heb vandaag de errors van mijn site opgelost met [HTML valideren](https://validator.w3.org/nu/)
+In totaal waren er 4 errors die makkelijk te fixen waren.
