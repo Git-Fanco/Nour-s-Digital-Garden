@@ -277,3 +277,12 @@ Ik heb ook een wave achtergrond toegevoeg aan mijn site. het was een hoofdpijn o
 ![alt text](<readme-images/Week_3_ Wave_process (2).png>)
 ![alt text](<readme-images/Week_3_ Wave_process (3).png>)
 ![alt text](<readme-images/Week_3_ Wave_process (4).png>)
+
+# 03/12/2026
+
+**Practicum Responsive grid + Grid-areas**
+Vandaag heb ik het Practicum Responsive grid + Grid-areas gedaan thuis. ik vond dit practicum best wel te doen. het grid-template-areas gedeelte vond ik best wel leuk om uit te voeren, maar ik had best wel veel moeite met het laatste gedeelte van oefening 2. Na een tijdje leest de code niet meer. en ik heb AI ernaar laten kijken, maar ik kreeg de zelfde oplossing die ik had bedacht steeds.
+
+![alt text](<readme-images/Week_3_Practicum Responsive_grid+Grid-areas (1).png>)
+![alt text](<readme-images/Week_3_Practicum Responsive_grid+Grid-areas (2).png>)
+![alt text](<readme-images/Week_3_Practicum Responsive_grid+Grid-areas (3).png>)
