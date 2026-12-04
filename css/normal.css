@@ -99,7 +99,7 @@ body {
   background-repeat: repeat;
 }
 
-h1 {
+h2 {
   text-align: center;
   margin: 0 auto;
   width: 100%;
@@ -112,7 +112,7 @@ h1 {
   font-family: "Chunko", system-ui;
 }
 
-h2 {
+h1 {
   text-align: center;
   margin: 1em auto 0 auto;
   width: 100%;
