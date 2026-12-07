@@ -32,7 +32,7 @@
   </head>
   <body>
     <label class="light_dark">
-      <input type="radio" name="theme" value="light-theme" />
+      <input aria-hidden="true" type="radio" name="theme" value="light-theme" />
       🌙
     </label>
     <label class="light_dark">
@@ -49,8 +49,9 @@
         groot is dat jij toch iets nieuws kan leren over de Marokkaanse cultuur.
       </h4>
     </header>
+
     <main>
-      <div class="custom-shape-divider-bottom-1796214595">
+      <div aria-hidden="true" class="custom-shape-divider-bottom-1796214595">
         <svg
           data-name="Layer 1"
           xmlns="http://www.w3.org/2000/svg"
@@ -65,7 +66,10 @@
       </div>
 
       <div class="grid-item">
-        <img src="images/Tagine.png" alt="Tagine pot in het zand" />
+        <img
+          src="images/Tagine.png"
+          alt="er ligt een Tagine pot klein beetje verborgen in een woestijn."
+        />
         <p>
           <!-- A tagine is a conical earthenware pot and the dish prepared in the
           tagine pot shares the same name as it’s cooking vessel. So tagine is a
@@ -83,7 +87,10 @@
           made of earthenware and were not glazed. Nowadays, tagines are made of
           different types of materials, glazed and elegantly decorated. -->
         </p>
-        <img src="images/Sheshia.png" alt="Sheshia hoed in het zand" />
+        <img
+          src="images/Sheshia.png"
+          alt="Er ligt ook een Sheshia hoed klein beetje verborgen in een woestijn."
+        />
         <p>
           <!--They are the Moroccan reeds hats of the people that inhabit the
           mountainous regions, known in Moroccan as Jbala. This stems from the
@@ -104,7 +111,7 @@
           Ik ga er mee akkoord dat ik mijn gegevens deel.
         </label>
         <fieldset>
-          <legend>Jouw Gegevens</legend>
+          <legend>Deel wat je te delen hebt.</legend>
           <label>
             Naam:
             <input type="text" name="naam" required />

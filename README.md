@@ -294,3 +294,24 @@ In totaal waren er 4 errors die makkelijk te fixen waren.
 
 Vandaag heb ik ook de sterrenachtergrond achteraan gekregen en het formulier voor nu naar rechts gegooid en een valide kleur toegevoegd.
 ![alt text](<readme-images/Week_3_process(2).png>)
+
+**De checkout vragen voor vandaag:**
+
+_Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?_
+dat is het controleren van HTML of er geen problemen zijn. en het is belangrijk om het vroeg te doen om de fouten die er zijn te aanpassen en van die fouten te leren
+
+_Welke dingen vielen je op?_
+Het viel me op dat mijn HTML niet zo chaotisch is als ik dacht. fixen van mijn HTML duurde 2 minuten.
+
+_Welke feedback heb je ontvangen tijdens het gesprek met je docenten?_
+-Het titelje minder dik maken voor sommige browsers
+-Iets verzinnen voor de formuleer onderaan.
+-De screenreaderervaring leuk maken.
+-clip path text verbeteren door middel van padding te gebruiken.
+
+**Practicum Position + Dialogs**
+Practicum van vandaag was aan de moeilijke, vind ik, maar na een paar keer goed lezen en zelf research gedaan kon ik alle oefeningen uitvoeren. ik ben van plan om wat ik geleerd heb bij oefening 3 mee te nemen naar mijn digitale garden.
+
+![alt text](<readme-images/Week_3_Practicum_Position+Dialogs(1).png>)
+![alt text](<readme-images/Week_3_Practicum_Position+Dialogs (2).png>)
+![alt text](<readme-images/Week_3_Practicum_Position+Dialogs (3).png>)
