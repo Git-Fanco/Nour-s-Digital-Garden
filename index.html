@@ -31,8 +31,9 @@
     ></script>
   </head>
   <body>
+    <a href="#main">Skip naar de inhoud</a>
     <label class="light_dark">
-      <input aria-hidden="true" type="radio" name="theme" value="light-theme" />
+      <input type="radio" name="theme" value="light-theme" />
       🌙
     </label>
     <label class="light_dark">
@@ -40,14 +41,18 @@
       ☀️
     </label>
     <header>
-      <h1>Nour's</h1>
-      <h2>Digital Oasis</h2>
-      <h3>Assalamualaikum warahmatullahi wabarakatuh,</h3>
-      <h4>
-        Op deze site wil ik graag niche delen over het land waar mijn ouders van
-        dan komen. Ik ben van plan om een connected site te bouwen waar de kans
-        groot is dat jij toch iets nieuws kan leren over de Marokkaanse cultuur.
-      </h4>
+      <h1>Nour's Digital Oasis</h1>
+      <h2>Assalamualaikum warahmatullahi wabarakatuh.</h2>
+      <div class="text">
+        <div class="left-side-text"></div>
+        <div class="right-side-text"></div>
+        <p>
+          Op deze site wil ik graag <span lang="en">niche</span> delen over het
+          land waar mijn ouders van dan komen. Ik ben van plan om een connected
+          site te bouwen waar de kans groot is dat jij toch iets nieuws kan
+          leren over de Marokkaanse cultuur.
+        </p>
+      </div>
     </header>
 
     <main>
@@ -64,14 +69,15 @@
           ></path>
         </svg>
       </div>
-
-      <div class="grid-item">
+      <div class="tagine">
         <img
-          src="images/Tagine.png"
+          src="images/Tagine.svg "
+          tabindex="0"
           alt="er ligt een Tagine pot klein beetje verborgen in een woestijn."
         />
-        <p>
-          <!-- A tagine is a conical earthenware pot and the dish prepared in the
+      </div>
+      <p>
+        <!-- A tagine is a conical earthenware pot and the dish prepared in the
           tagine pot shares the same name as it’s cooking vessel. So tagine is a
           dish and also a cooking pot. Historically, the nomads in North Africa
           used the tagine pot as a “portable oven”, allowing them to prepare
@@ -86,13 +92,16 @@
           ingredients moist and the meat buttery. The tagines were traditionally
           made of earthenware and were not glazed. Nowadays, tagines are made of
           different types of materials, glazed and elegantly decorated. -->
-        </p>
+      </p>
+      <div class="sheshia">
         <img
-          src="images/Sheshia.png"
+          src="images/Sheshia.svg"
+          tabindex="0"
           alt="Er ligt ook een Sheshia hoed klein beetje verborgen in een woestijn."
         />
-        <p>
-          <!--They are the Moroccan reeds hats of the people that inhabit the
+      </div>
+      <p>
+        <!--They are the Moroccan reeds hats of the people that inhabit the
           mountainous regions, known in Moroccan as Jbala. This stems from the
           Arabic word, Jbel, meaning mountain. So… Jbala means mountain people.
           The Jbala inhabit the areas around Rif Mountains as you head southward
@@ -101,8 +110,7 @@
           the traditional sheshias coloring the countryside and the local souks,
           covering the heads of jbeli (mountain men) and jbeliya (mountain
           women) as they have for centuries.-->
-        </p>
-      </div>
+      </p>
     </main>
     <footer>
       <form>

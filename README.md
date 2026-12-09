@@ -315,3 +315,44 @@ Practicum van vandaag was aan de moeilijke, vind ik, maar na een paar keer goed 
 ![alt text](<readme-images/Week_3_Practicum_Position+Dialogs(1).png>)
 ![alt text](<readme-images/Week_3_Practicum_Position+Dialogs (2).png>)
 ![alt text](<readme-images/Week_3_Practicum_Position+Dialogs (3).png>)
+
+# 07/12/2026
+
+**Bi-weekly geek 2**
+Vandaag was het tweede moment van de Bi-weekly geek. Net als bij de volgende keer heb ik in een groepje een hoofdvraag gekregen. Deze keer ging de vraag over of er vrijheid is als misinformatie verboden wordt. Mijn groepje en ik hebben deelvragen verzonnen voor de hoofdvraag en erna onderzoeksmethodes gekoppeld aan de deelvragen van een ander groepje.
+
+Steije feedback vanuit het Screenreading testing:
+H1 en H2 samen toevoegen in de header.
+Dark en light mode knop hoverable maken.
+
+Ik heb ook de WCAG checklist ingevuld. uit die lijst kwam er duidelijk uit wat mijn aandacht nodig heeft zoals heading elementen gebruiken om een onderwerp te introdiceren. List en links elementen gebruiken.
+
+**De checkout vragen voor vandaag:**
+
+_Waar staat WCAG en A11y voor?_
+WCAG staat voor Web Content Accessibility Guidelines en A11y staat voor digitale accessibility.
+
+_Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?_
+Tot nu toe een screenreader, en dat komt doordat mijn site meer elementen heeft die goed zijn om met een toetsenbord te bedienen.
+
+_Met welke beperking rekening houden vind je het meest lastig? Vind je dat je beperkt wordt in wat je kunt ontwerpen? Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?_ Ik vind het beperking kleuren blind wel een uitdaging, omdat ik goed moet letten dat kleuren zoals rood of groen niet teveel op elkaar lijken. en als ik wel dat doe, dan moet ik naast kleur iets anders extra verzinnen om kleurenblind mensen te helpen. Maar ik zie dit als een uitdaging waar ik een oplossing voor moet maken.
+
+Ik heb ook wat veranderingen gemaakt aan mijn formulier. Mijn images zijn nu ook te bereiken met alleen een toetsenbord en er is een hoveranimatie aanwezig.
+![alt text](<readme-images/Week_4_Changes (1).png>)
+![alt text](<readme-images/Week_4_Changes (2).png>)
+
+# 08/12/2026
+
+**Practicum toegankelijkheid**
+
+Dit practicum was zeer zeker 1 van de belangrijkste, vooral omdat onze digitale garden aankomende vrijdag toegankelijk moet zijn. Ik heb erg tevreden met wat ik in dit practicum heb geleerd.
+![alt text](<readme-images/Week_4_Practicum_toegankelijkheid (1).png>)
+![alt text](<readme-images/Week_4_Practicum_toegankelijkheid (2).png>)
+
+# 09/12/2026
+
+Ik heb vandaag mijn site meer responsive gemaakt door een clamp calculator te gebruiken voor mijn zandachtergrond, tekst en images. Ook heb ik mijn images in een grid gezet.
+![alt text](readme-images/Week_4_Responsive_changes.png)
+
+Nadat dat heb ik een skip naar content erbij toegevoegd en mijn tekst verbetert met shape outside tool.
+![alt text](readme-images/Week_4_skip_content_and_text.png)
