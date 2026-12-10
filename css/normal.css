@@ -223,15 +223,17 @@ h2 {
 
 main {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
   grid-template-rows: 1fr 1fr;
+  align-items: center;
+  justify-items: center;
 }
 
 .tagine img {
   width: clamp(
-    12.5rem,
-    11.9703rem + 5.6497vw,
-    18.75rem
+    6.25rem,
+    4.1314rem + 22.5989vw,
+    31.25rem
   ); /* Clamp Calculator voor Tagine img*/
   height: clamp(
     7.8125rem,
@@ -242,9 +244,9 @@ main {
 
 .sheshia img {
   width: clamp(
-    12.5rem,
-    11.9703rem + 5.6497vw,
-    18.75rem
+    6.25rem,
+    4.1314rem + 22.5989vw,
+    31.25rem
   ); /* Clamp Calculator voor Sheshi img*/
   height: clamp(
     7.8125rem,
@@ -255,12 +257,12 @@ main {
 
 .tagine {
   grid-row-start: 1; /* V positie van tagine img*/
-  grid-column-start: 2; /* H positie van tagine img*/
+  grid-column-start: 1; /* H positie van tagine img*/
 }
 
 .sheshia {
   grid-row-start: 2; /* V positie van Sheshia img*/
-  grid-column-start: 4; /* H positie van Sheshia img*/
+  grid-column-start: 2; /* H positie van Sheshia img*/
 }
 
 img {
