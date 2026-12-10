@@ -105,6 +105,8 @@ label.light_dark {
 
 html {
   color-scheme: light dark;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 body > a:first-of-type {
   position: absolute;
