@@ -356,3 +356,50 @@ Ik heb vandaag mijn site meer responsive gemaakt door een clamp calculator te ge
 
 Nadat dat heb ik een skip naar content erbij toegevoegd en mijn tekst verbetert met shape outside tool.
 ![alt text](readme-images/Week_4_skip_content_and_text.png)
+
+# 11/12/2026
+
+![alt text](readme-images/Week_4_zelfevaluatie.jpg)
+
+Punten die ik meeneem voor mijn site van uit het Retrospect-gesperk
+
+- details-element voor p-tekst
+
+- verschillende states van verstuurknop,
+
+- licht-darkmode toegankelijke voor slechte ziens uitleg
+
+We hebben weer een retrospectopdracht gekregen en weer een metafoor gemaakt over hoe ik vond dat dit springt. Mijn metafoor is een papieren vliegtuig dat met een beetje moeite uit een huis vliegt. het representeert mijn consistente werktempo met een beetje moeilijke momenten.
+
+![alt text](readme-images/Week_4_retrospect_1.jpg)
+![alt text](readme-images/Week_4_retrospect_2.jpg)
+![alt text](readme-images/Week_4_retrospect_3.jpg)
+
+# 14/12/2026
+
+We hebben vandaag met de hele klassen in Teams artikelen gelezen. Het artikel van mijn groepje ging over rhythm gebruiken in typografische layout door counterpoints. 1 van de counterpoints is focal point en dat is eigenlijk gewoon contrast met five methodes size, shape, color, weight en space.
+
+Songtekst schetsen van Let It Happen van Tame Impala. Ik vind naast dat het een leuk nummer is het passen bij de site, omdat het nummer aan de rustige kant is en een glof gevoel geeft.
+![alt text](readme-images/Week_5_Songtekst_schetsen_1.jpg)
+![alt text](readme-images/Week_5_Songtekst_schetsen_2.jpg)
+![alt text](readme-images/Week_5_Songtekst_schetsen_3.jpg)
+![alt text](readme-images/Week_5_Songtekst_schetsen_4.jpg)
+![alt text](readme-images/Week_5_Songtekst_schetsen_5.jpg)
+
+**De checkout vragen voor vandaag:**
+
+_Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. (Hint, alle termen staan in de artikelen die we samen gelezen hebben)_
+Ik heb niet alles onthouden dus ik beantwoord de stuk tekst die ik heb gelezen.
+Focuspunt is het gedeelte waar de meeste of eerste aandacht wordt getrokken en dat doe je door gebruik te maken van contrast.
+De 5 soorten contrast zijn: shape, color, size, weight en space.
+
+_Wat is jouw ideale regellengte (measure)? Leg uit waarom._
+40 of 45. Ik wil mijn teksten niet telang houden en deze lengte ligt nog in de sweet spot van 40 tot 60.
+
+_Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?_
+Grootte, omdat als ik duidelijk een belangrijk punt wil duidelijk maken, ik het zou doen met de variabele die het makkelijkst te gebruiken is.
+
+# 15/12/2026
+
+Ik heb vandaag een begin gemaakt aan mijn digitale vertaling van mijn Let It Happen van Tame Impala schets
+![readme-images/Week_5_eerste_digitale_vertaling.png](readme-images/Week_5_eerste_digitale_vertaling.png)

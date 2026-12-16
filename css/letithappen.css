@@ -1,0 +1,39 @@
+/* MARK: fonts */
+@font-face {
+  font-family: "Seraphs";
+  src: url("font/SeraphsVF.woff") format("woff"); /* Modern Browsers */
+}
+
+/* MARK: items */
+body {
+  font-family: "Seraphs", system-ui;
+  background-image: url("../images/Let_it_happen_Tame_Impala.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 1;
+}
+
+Main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 2em;
+}
+
+ul {
+  color: #ffffff;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+}
+
+h1 {
+  margin-left: 50px;
+  color: #ffffff;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 0.5em;
+}
+
+ul li {
+  list-style-type: none;
+}

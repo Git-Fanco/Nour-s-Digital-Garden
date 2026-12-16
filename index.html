@@ -32,11 +32,17 @@
   </head>
   <body>
     <a href="#main">Skip naar de inhoud</a>
-    <label class="light_dark">
+    <label
+      class="light_dark"
+      alt="emojie Knop van een maan, waar me je licht modes aan zet"
+    >
       <input type="radio" name="theme" value="light-theme" />
       🌙
     </label>
-    <label class="light_dark">
+    <label
+      class="light_dark"
+      alt="emojie Knop van een zon, waar me je donker modes aan zet"
+    >
       <input type="radio" name="theme" value="dark-theme" checked />
       ☀️
     </label>
@@ -132,7 +138,13 @@
             Bericht:
             <textarea name="bericht" required></textarea>
           </label>
-          <button>Versturen</button>
+          <button onclick="myalert()">submit</button>
+
+          <script>
+            function myalert() {
+              alert("order is confirmed");
+            }
+          </script>
         </fieldset>
       </form>
     </footer>
