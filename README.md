@@ -403,3 +403,27 @@ Grootte, omdat als ik duidelijk een belangrijk punt wil duidelijk maken, ik het 
 
 Ik heb vandaag een begin gemaakt aan mijn digitale vertaling van mijn Let It Happen van Tame Impala schets
 ![readme-images/Week_5_eerste_digitale_vertaling.png](readme-images/Week_5_eerste_digitale_vertaling.png)
+
+# 16/12/2026
+
+**De checkout vragen voor vandaag:**
+
+_Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker._
+Zo blijft je site makkelijk responsief tijdens het bouweb en de bezoeker kan verschillende plekken in je site niet verwarren, omdat alles in grids staat.
+
+_Noem drie manieren om chaos in je ontwerp te voorkomen._
+Grids gebruiken, fatsoenlijk coden, annotaties.
+
+_Hoeveel gekkigheid moet er in je werk zitten?_
+Als het bij de ontwerp past dan zo veel mogelijk.
+
+# 17/12/2026
+
+**Practicum variabele fonts**
+
+Vandaag ging het operatiecum over hoe je met fonts werkt die variabelen hebben en die ook een hoveranimatie geven. Dit practicum was goed te volgen en ik heb veel kunnen leren over variabele en ook hovertransisties.
+
+![alt text](<readme-images/Week_5_Practicum_variabele_fonts (4).png>)
+![alt text](<readme-images/Week_5_Practicum_variabele_fonts (1).png>)
+![alt text](<readme-images/Week_5_Practicum_variabele_fonts (2).png>)
+![alt text](<readme-images/Week_5_Practicum_variabele_fonts (3).png>)

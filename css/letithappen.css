@@ -1,7 +1,9 @@
 /* MARK: fonts */
 @font-face {
   font-family: "Seraphs";
-  src: url("font/SeraphsVF.woff") format("woff"); /* Modern Browsers */
+  src: url("../fonts/SeraphsVF.woff") format("woff");
+  font-style: normal;
+  /* Modern Browsers */
 }
 
 /* MARK: items */
@@ -15,8 +17,8 @@ body {
 
 Main {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  gap: 2em;
+  grid-template-columns: 1fr 47em 1fr;
+  gap: 0.1em;
 }
 
 ul {
@@ -24,14 +26,24 @@ ul {
   border-radius: 20px;
   background: rgba(0, 0, 0, 0.7);
   padding: 15px;
+  grid-column-start: 2;
+  font-size: 1.5em;
+  font-variation-settings:
+    "wght" 200,
+    "SRFS" 40;
 }
 
 h1 {
   margin-left: 50px;
   color: #ffffff;
   border-radius: 20px;
-  background: rgba(0, 0, 0, 0.5);
-  padding: 0.5em;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 0.1em;
+  font-variation-settings:
+    "EDPT" 200,
+    "EHLT" 25;
+  text-align: center;
+  font-size: 4em;
 }
 
 ul li {
