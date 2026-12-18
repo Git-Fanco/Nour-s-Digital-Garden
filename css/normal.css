@@ -264,12 +264,12 @@ main {
     6.25rem,
     4.1314rem + 22.5989vw,
     31.25rem
-  ); /* Clamp Calculator voor Sheshi img*/
+  ); /* Clamp Calculator voor clay pot img*/
   height: clamp(
     7.8125rem,
     7.1504rem + 7.0621vw,
     15.625rem
-  ); /* Clamp Calculator voor Sheshi img*/
+  ); /* Clamp Calculator voor clay pot img*/
 }
 
 .tagine {
@@ -283,8 +283,8 @@ main {
 }
 
 .claypot {
-  grid-row-start: 3; /* V positie van Sheshia img*/
-  grid-column-start: 1; /* H positie van Sheshia img*/
+  grid-row-start: 3; /* V positie van clay pot img*/
+  grid-column-start: 1; /* H positie van clay pot img*/
 }
 
 img {
