@@ -29,8 +29,15 @@ ul {
   grid-column-start: 2;
   font-size: 1.5em;
   font-variation-settings:
+    "wght" 100,
+    "SRFS" 0;
+  transition: 2s;
+}
+
+:hover ul {
+  font-variation-settings:
     "wght" 200,
-    "SRFS" 40;
+    "SRFS" 45;
 }
 
 h1 {

@@ -259,6 +259,19 @@ main {
   ); /* Clamp Calculator voor Sheshi img*/
 }
 
+.claypot img {
+  width: clamp(
+    6.25rem,
+    4.1314rem + 22.5989vw,
+    31.25rem
+  ); /* Clamp Calculator voor Sheshi img*/
+  height: clamp(
+    7.8125rem,
+    7.1504rem + 7.0621vw,
+    15.625rem
+  ); /* Clamp Calculator voor Sheshi img*/
+}
+
 .tagine {
   grid-row-start: 1; /* V positie van tagine img*/
   grid-column-start: 1; /* H positie van tagine img*/
@@ -267,6 +280,11 @@ main {
 .sheshia {
   grid-row-start: 2; /* V positie van Sheshia img*/
   grid-column-start: 2; /* H positie van Sheshia img*/
+}
+
+.claypot {
+  grid-row-start: 3; /* V positie van Sheshia img*/
+  grid-column-start: 1; /* H positie van Sheshia img*/
 }
 
 img {
@@ -291,7 +309,7 @@ img:focus {
   left: 0em;
   right: 0em;
   width: 100%;
-  height: clamp(65.625rem, 64.5657rem + 11.2994vw, 78.125rem); /* height wave */
+  height: clamp(75rem, 73.411rem + 16.9492vw, 93.75rem); /* height wave */
   overflow: hidden;
   line-height: 0;
   z-index: -2;
