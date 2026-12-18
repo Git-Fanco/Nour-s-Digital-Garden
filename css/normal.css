@@ -425,6 +425,7 @@ button {
   size: 5em;
   font-family: "Unageo", system-ui;
   background-color: var(--sand-color);
+  transition: 0.5s; /*transtion voor de knop*/
 }
 
 button:hover {
