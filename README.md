@@ -427,3 +427,38 @@ Vandaag ging het operatiecum over hoe je met fonts werkt die variabelen hebben e
 ![alt text](<readme-images/Week_5_Practicum_variabele_fonts (1).png>)
 ![alt text](<readme-images/Week_5_Practicum_variabele_fonts (2).png>)
 ![alt text](<readme-images/Week_5_Practicum_variabele_fonts (3).png>)
+
+# 18/12/2026
+
+Vandaag hebben we SVG tekkenen geleerd van Justus met alleen html en dit heb ik uiteindelijk er van gemaakt.
+![alt text](readme-images/Week_5_SVG_tekenen_met_justus.png)
+
+Ook heb ik feedbacktips gekregen van docenten en medestudenten.
+
+- Div veranderen naar artikelen.
+- Div zand achtergrond misschien als svg-achtergrond maken van Justus. > https://jpress.ju5tu5.nl/#9
+- scrollbar en formulier stelen naar iets samen.
+- hover-elementen consistent houden.
+- text iets groter.
+- de emojies in mijn songtekst 'dynamics' met het nummer toevoegen.
+
+Feedback van groter text toegevoegd + nieuw element erbij clay pot.
+![alt text](readme-images/Week_5_Feedback_aanpassingen.png)
+
+**De checkout vragen voor vandaag:**
+
+Feedback tips die ik heb gekregen vandaag.
+
+_Welke variabelen van Seraphs gebruik je in de opmaak van je songtekst?_
+Tenminste deze twee --> font-variation-settings: "wght" 200, "SRFS" 45; font-variation-settings: "wght" 100, "SRFS" 0;
+
+_Wat voegt iedere variabele toe aan je ontwerp (denk aan leesbaarheid, hiërarchie of de uitstraling die je wil bereiken)?_
+Tot nu toe wordt de tekst langer door de variabele. ik wil dat sommige woorden langer worden gemaakt, net zoals de zanger die woorden langer uitspreekt in het nummer
+
+_Hoe zou je animatie kunnen toepassen om het ritme of de accenten in de weergave van je songtekst nog beter visueel te maken?_
+Ik kan de songtekst een looping animatie geven om.
+
+# 21/12/2026
+
+Met een suggestie en voorbeeld van een site van Justus (https://jpress.ju5tu5.nl/#9) heb ik mijn zandgolven verbeterd.
+![alt text](readme-images/Week_vakantie_progress.png)

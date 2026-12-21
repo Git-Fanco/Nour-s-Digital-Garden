@@ -12,9 +12,13 @@
     #967366
   ); /* zand kleur (dark en light mode)*/
   --contrast-color: light-dark(
-    #8b5f38,
-    #3f312d
+    #d39259,
+    #856358
   ); /* zand kleur 2 (dark en light mode)*/
+  --contrast-color-2: light-dark(
+    #c58650,
+    #72584f
+  ); /* zand kleur 3 (dark en light mode)*/
 
   transition:
     color 800ms ease,
@@ -163,7 +167,7 @@ body {
   background-color: var(--background);
   position: relative;
   margin: 0;
-  padding: 3.5rem 1rem 2rem; /* Top padding leaves room for the moon icon */
+  padding: 3.5rem 1rem 0rem; /* Top padding leaves room for the moon icon */
   background-image: url("../images/Site\ background.svg");
   background-position: left;
   background-repeat: repeat;
@@ -190,23 +194,23 @@ h2 {
   margin: 1rem auto;
   width: 100%;
   font-size: clamp(
-    12px,
-    11.322px + 0.452vw,
-    20px
+    0.9375rem,
+    0.8845rem + 0.565vw,
+    1.5625rem
   ); /* Clamp Calculator voor text*/
   line-height: 1.5;
   font-family: "Unageo", system-ui;
-  font-weight: 400;
+  font-weight: 500;
 }
 
 .text {
-  width: clamp(6.25rem, 4.661rem + 16.9492vw, 25rem);
+  width: clamp(6.25rem, 3.6017rem + 28.2486vw, 37.5rem);
   height: 260px;
   text-align: justify;
   line-height: 1.4;
   text-align: center;
   margin: 1rem auto;
-  font-size: clamp(0.4375rem, 0.3898rem + 0.5085vw, 1rem);
+  font-size: clamp(0.4375rem, 0.3686rem + 0.7345vw, 1.25rem);
 }
 
 .left-side-text {
@@ -289,7 +293,7 @@ main {
 
 img {
   --scale: 1;
-  --transition-duration: 250ms;
+  --transition-duration: 500ms;
   scale: var(--scale);
   transition: scale var(--transition-duration) ease-in-out;
 }
@@ -302,48 +306,18 @@ img:focus {
   --scale: 1.1; /* animatie var voor focus tab*/
 }
 
-/* https://www.shapedivider.app/ */
-.custom-shape-divider-bottom-1796214595 {
+svg {
   position: absolute;
-  bottom: 0em;
   left: 0em;
   right: 0em;
-  width: 100%;
-  height: clamp(75rem, 73.411rem + 16.9492vw, 93.75rem); /* height wave */
-  overflow: hidden;
-  line-height: 0;
-  z-index: -2;
-}
-
-.custom-shape-divider-bottom-1796214595 svg {
-  position: relative;
-  display: block;
-  width: calc(137% + 1.3px);
-  height: clamp(1.25rem, 0.4555rem + 8.4746vw, 10.625rem); /* golven wave */
-  transform: rotate(180deg);
-}
-
-.custom-shape-divider-bottom-1796214595 .shape-fill {
-  fill: var(--sand-color);
-}
-
-.custom-shape-divider-bottom-1796214595::after {
   content: "";
   display: block;
   width: 100%;
-  height: 150%;
-  background-color: var(--sand-color);
-  margin-top: -1px;
+  height: 105%;
+  top: clamp(-6.875rem, -7.4576rem + 6.2147vw, 0rem);
+  line-height: 0;
+  z-index: -2;
 }
-
-@media (min-width: 768px) and (max-width: 1023px) {
-  .custom-shape-divider-bottom-1796214595 svg {
-    width: calc(137% + 1.3px);
-    height: 154px;
-    max-width: 100%;
-  }
-}
-/* https://www.shapedivider.app/ */
 
 p {
   width: 100%;
@@ -374,7 +348,7 @@ form {
   border-style: double;
   border-width: 0.5em;
   border-radius: 1em;
-  border-color: var(--contrast-color);
+  border-color: var(--sand-colors);
 }
 
 label {
@@ -446,13 +420,13 @@ textarea:focus {
 
 input:valid,
 textarea:valid {
-  border: 3px solid var(--contrast-color);
+  border: 3px solid var(--sand-color);
   border-radius: 5px;
 }
 
 input:valid:focus,
 textarea:valid:focus {
-  outline: 3px solid var(--contrast-color);
+  outline: 3px solid var(--sand-color);
   border-radius: 5px;
 }
 
