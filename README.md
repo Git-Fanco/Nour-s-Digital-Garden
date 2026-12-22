@@ -462,3 +462,8 @@ Ik kan de songtekst een looping animatie geven om.
 
 Met een suggestie en voorbeeld van een site van Justus (https://jpress.ju5tu5.nl/#9) heb ik mijn zandgolven verbeterd.
 ![alt text](readme-images/Week_vakantie_progress.png)
+
+# 22/12/2026
+
+Ik heb vandaag mijn formulier in een pop-up geplaatst met hulp van een oude Practicum, Position + Dialogs
+![alt text](readme-images/Week_vakantie_progress_2.png)

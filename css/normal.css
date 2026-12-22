@@ -19,6 +19,7 @@
     #c58650,
     #72584f
   ); /* zand kleur 3 (dark en light mode)*/
+  --whitespace: clamp(1.25em, 5vw, 2em);
 
   transition:
     color 800ms ease,
@@ -306,7 +307,7 @@ img:focus {
 svg {
   position: absolute;
   left: 0;
-  bottom: 0;
+  bottom: 50;
   width: 120%;
   height: calc(100% + 120px);
   z-index: -2;
@@ -332,16 +333,18 @@ footer {
   padding-top: 5em;
 }
 
+button.formulaire {
+  display: block;
+  margin: auto;
+  margin-bottom: 50px;
+}
+
 form {
   max-width: 30em;
   font-family: "Unageo", system-ui;
   justify-self: center;
   padding-right: 3em;
-  padding: 1em 1em 0 0.8em;
-  border-style: double;
-  border-width: 0.5em;
-  border-radius: 1em;
-  border-color: var(--sand-colors);
+  padding: 1em;
 }
 
 label {
@@ -387,11 +390,10 @@ legend {
 
 button {
   padding: 10px;
-  border-radius: 40px;
+  border-radius: 20px;
   border-width: 5px;
   size: 5em;
   font-family: "Unageo", system-ui;
-  background-color: var(--sand-color);
   transition: 0.5s; /*transtion voor de knop*/
 }
 
@@ -421,6 +423,81 @@ input:valid:focus,
 textarea:valid:focus {
   outline: 3px solid var(--sand-color);
   border-radius: 5px;
+}
+
+footer dialog::backdrop {
+  background-color: rgba(30, 27, 29, 0.6);
+  backdrop-filter: blur(0.5em);
+}
+
+html:has(footer dialog[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+dialog button.close {
+  position: absolute;
+  right: 50px;
+  z-index: 3;
+}
+
+main dialog {
+  position: fixed;
+  right: var(--whitespace);
+  bottom: var(--whitespace);
+  left: auto;
+  z-index: 2;
+}
+
+main dialog {
+  transform-origin: bottom right;
+  transform: scale(0.5);
+  transition:
+    transform 0.2s ease-out,
+    overlay 0.2s ease-out allow-discrete,
+    display 0.2s ease-out allow-discrete;
+}
+
+main dialog[open] {
+  transform: scale(0.9);
+}
+
+@starting-style {
+  main dialog[open] {
+    transform: scale(0.5);
+  }
+}
+
+footer dialog {
+  transform: scale(0.1);
+  transition:
+    transform 0.4s ease-out,
+    overlay 0.4s ease-out allow-discrete,
+    display 0.4s ease-out allow-discrete;
+}
+
+footer dialog[open] {
+  transform: scale(1);
+}
+
+@starting-style {
+  footer dialog[open] {
+    transform: scale(0.1);
+  }
+}
+
+footer dialog::backdrop {
+  transition: 0.6s;
+}
+
+footer dialog[open]::backdrop {
+  opacity: 1;
+}
+
+@starting-style {
+  footer dialog[open]::backdrop {
+    opacity: 0;
+  }
 }
 
 /**************************
