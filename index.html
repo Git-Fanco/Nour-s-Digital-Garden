@@ -31,7 +31,14 @@
     ></script>
   </head>
   <body>
-    <a href="#main">Skip naar de inhoud</a>
+    <nav>
+      <a href="#main">Skip naar de inhoud</a>
+      <button class="formulaire" commandfor="formulaire" command="show-modal">
+        formulaire
+      </button>
+      <a href="letithappen.html">Song Text</a>
+    </nav>
+
     <label
       class="light_dark"
       alt="emojie Knop van een maan, waar me je licht modes aan zet"
@@ -61,7 +68,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main" action="#" method="post">
       <svg
         viewBox="0 0 1600 900"
         preserveAspectRatio="xMidYMid slice"
@@ -136,9 +143,7 @@ klei kopje klein beetje verborgen in een woestijn."
         <!-- -->
       </p>
     </main>
-    <button class="formulaire" commandfor="formulaire" command="show-modal">
-      formulaire
-    </button>
+
     <footer>
       <dialog id="formulaire" class="modal" closedby="any">
         <form method="dialog">

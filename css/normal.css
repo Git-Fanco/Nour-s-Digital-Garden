@@ -334,9 +334,6 @@ footer {
 }
 
 button.formulaire {
-  display: block;
-  margin: auto;
-  margin-bottom: 50px;
 }
 
 form {
@@ -389,10 +386,10 @@ legend {
 }
 
 button {
-  padding: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
   border-radius: 20px;
-  border-width: 5px;
-  size: 5em;
+  border-width: 2px;
   font-family: "Unageo", system-ui;
   transition: 0.5s; /*transtion voor de knop*/
 }
@@ -500,6 +497,31 @@ footer dialog[open]::backdrop {
   }
 }
 
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  font-family: "Unageo", system-ui;
+}
+
+nav a {
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.4rem 0;
+  transition:
+    color 0.3s ease-in-out,
+    opacity 0.3s ease-in-out;
+}
+
+nav a:hover {
+}
+
+nav:has(a:hover) a:not(:hover) {
+  opacity: 0.3;
+}
 /**************************
 * MARK: Section ...
 ***************************/

@@ -467,3 +467,8 @@ Met een suggestie en voorbeeld van een site van Justus (https://jpress.ju5tu5.nl
 
 Ik heb vandaag mijn formulier in een pop-up geplaatst met hulp van een oude Practicum, Position + Dialogs
 ![alt text](readme-images/Week_vakantie_progress_2.png)
+
+# 24/12/2026
+
+Ik heb vandaan een werkende nav bar gemaakt voor mijn site.
+![alt text](readme-images/Week_vakantie_progress_3.png)
